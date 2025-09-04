@@ -1,0 +1,58 @@
+<div class="container">
+  <h2>Employee Management</h2>
+
+  <!-- Employee Form -->
+  <form #empForm="ngForm" (ngSubmit)="saveEmployee()">
+    <div>
+      <label for="name">Name:</label>
+      <input type="text" id="name" [(ngModel)]="employee.name" name="name" required />
+    </div>
+
+    <div>
+      <label for="department">Department:</label>
+      <input type="text" id="department" [(ngModel)]="employee.department" name="department" required />
+    </div>
+
+    <div>
+      <label for="salary">Salary:</label>
+      <input type="number" id="salary" [(ngModel)]="employee.salary" name="salary" required min="0" />
+    </div>
+
+    <button type="submit">{{ isEdit ? 'Update Employee' : 'Add Employee' }}</button>
+    <button type="button" (click)="resetForm()">Reset</button>
+  </form>
+
+  <hr />
+
+  <!-- Employee Table -->
+  <div *ngIf="employees.length > 0; else noEmployees">
+    <table border="1" cellpadding="8">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Department</th>
+          <th>Salary</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let emp of employees; trackBy: trackById">
+          <td>{{ emp.id }}</td>
+          <td>{{ emp.name }}</td>
+          <td>{{ emp.department }}</td>
+          <td>{{ emp.salary | currency }}</td>
+          <td>
+            <button (click)="editEmployee(emp)">Edit</button>
+            <button (click)="deleteEmployee(emp.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- No Employees Message -->
+  <ng-template #noEmployees>
+    <p>No employees found.</p>
+  </ng-template>
+</div>
