@@ -1,0 +1,130 @@
+/* Background */
+.employee-portal {
+  background: url('/assets/bg1.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Title */
+.portal-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Form Card */
+.form-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 0 auto 30px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.form-title {
+  color: #3b3bff;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #3b3bff, #8a2be2);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: #ccc;
+  color: #333;
+}
+
+.btn-edit {
+  background: #ffa500;
+  color: #fff;
+}
+
+.btn-delete {
+  background: #e63946;
+  color: #fff;
+}
+
+/* Records Table */
+.records-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 90%;
+  margin: auto;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.records-title {
+  color: #3b3bff;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead th {
+  background: linear-gradient(90deg, #3b3bff, #8a2be2);
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+tbody td {
+  background: #fff;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.no-data {
+  color: #666;
+  font-style: italic;
+  margin-top: 10px;
+}
